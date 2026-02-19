@@ -3,7 +3,7 @@
 Let me teach you from a **real lab** from **TryHackMe "Love at First Breach 2026"** competition (Advanced Track)...
 
 ## 📄 **Full Report Here:**
-[![Click On Me](PentestReport-CVE-2025-55182.pdf)](https://github.com/imad457/YouCan-Admin-Takeover/blob/main/PentestReport-CVE-2025-55182.pdf)
+[![Click On Me !](PentestReport-CVE-2025-55182.pdf)](https://github.com/imad457/YouCan-Admin-Takeover/blob/main/PentestReport-CVE-2025-55182.pdf)
 
 **🔥 Inside: CVE-2025-55182 → Shell PoC → Privilege Escalation → Root + Remediation**
 
